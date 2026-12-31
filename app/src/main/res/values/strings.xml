@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">TrackMate</string>
+    <string name="tracking_active">TrackMate is tracking</string>
+    <string name="points_recorded">%1$d points recorded</string>
+    <string name="precise_location_needed">Allow precise location to record a track</string>
+</resources>
